@@ -1,0 +1,35 @@
+# Publish only source, tests, artwork and the build recipe.
+/*
+!/.gitignore
+!/README.md
+!/run.py
+!/requirements.txt
+!/requirements-build.txt
+!/ChatGuard.spec
+!/chatguard/
+/chatguard/*
+!/chatguard/*.py
+!/tests/
+/tests/*
+!/tests/test_*.py
+!/assets/
+/assets/*
+!/assets/chatguard.ico
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/release.yml
+
+# Local-only data, including nested copies.
+config.json
+config.json.*
+*.log*
+__pycache__/
+*.py[cod]
+.venv*/
+logs/
+build/
+dist/
+inspect_wecom.py
+wecom_inspect_result.txt
