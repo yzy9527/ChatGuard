@@ -31,10 +31,10 @@ Windows 企业微信防误发工具。在托盘中添加关键词，当前聊天
 
 ## 从源码运行
 
-Windows x64、Python 3.13，在项目根目录用 PowerShell 执行以下命令。
+Windows x64、Python 3.12，在项目根目录用 PowerShell 执行以下命令。
 
 ```powershell
-py -3.13 -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\pythonw.exe run.py
 ```
